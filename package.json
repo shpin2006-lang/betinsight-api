@@ -1,0 +1,13 @@
+{
+  "name": "betinsight-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BetInsight AI backend - sports analytics API",
+  "engines": {
+    "node": "^>=18"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
